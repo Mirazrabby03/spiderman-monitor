@@ -1,0 +1,19 @@
+{
+  "name": "spiderman-seat-monitor",
+  "version": "1.0.0",
+  "description": "Monitors Cineplex for Spider-Man movie seat availability and sends Telegram alerts",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "monitor": "node monitor.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": ["cineplex", "seat-monitor", "nodejs"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "nodemailer": "^6.9.0"
+  }
+}
